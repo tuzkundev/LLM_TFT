@@ -36,6 +36,7 @@ The weight files are stored with Git LFS. Run `git lfs install` before cloning, 
 | `gguf/tft-qwen3-0.6b-q8_0.gguf` | Merged model, Q8_0, for llama.cpp / LM Studio / Ollama |
 | `hf/` | Merged model in Hugging Face format (safetensors, bf16) |
 | `lora/adapters.safetensors` | LoRA adapter only (MLX format), for applying on top of Qwen3-0.6B |
+| `tft_control/` | Experimental macOS tool that reads the TFT window and turns the model's plans into mouse actions (PvE only, see its README) |
 
 SHA-256 checksums:
 
